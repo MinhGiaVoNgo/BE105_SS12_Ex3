@@ -1,0 +1,8 @@
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\config\DataInitializer.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\config\RedissonConfig.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\controller\FlashSaleController.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\dto\PurchaseResponse.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\entity\FlashSaleProduct.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\FlashSaleApplication.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\repository\FlashSaleProductRepository.java
+M:\JAVA_BACKEND\BTVN_Devops\SS12\Ex3\flash-sale-service\src\main\java\com\ecommerce\flashsale\service\FlashSaleService.java

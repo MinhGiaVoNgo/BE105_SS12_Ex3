@@ -1,0 +1,8 @@
+com\ecommerce\flashsale\repository\FlashSaleProductRepository.class
+com\ecommerce\flashsale\service\FlashSaleService.class
+com\ecommerce\flashsale\dto\PurchaseResponse.class
+com\ecommerce\flashsale\config\RedissonConfig.class
+com\ecommerce\flashsale\config\DataInitializer.class
+com\ecommerce\flashsale\FlashSaleApplication.class
+com\ecommerce\flashsale\controller\FlashSaleController.class
+com\ecommerce\flashsale\entity\FlashSaleProduct.class
